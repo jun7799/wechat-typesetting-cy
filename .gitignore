@@ -1,0 +1,10 @@
+# 排版输出
+output/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db

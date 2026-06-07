@@ -1,0 +1,530 @@
+<!--
+  微信公众号排版模板 — 暖色教程风
+  暖白底 + 橙色强调，口语化教程风格
+  主色: #FF6B35 (活力橙) / #2D9CDB (信息蓝)
+  背景: #FAFAF8 (暖白)
+  适用: 教程、step-by-step、踩坑实录、工具推荐
+  公众号: AI混子-俊
+
+  微信适配注意事项：
+  1. 并排布局用 <table>，不用 display:flex
+  2. 所有背景色用实色 hex，不用 rgba() 背景
+  3. 文字颜色的 rgba() 可以正常使用
+  4. 不用 linear-gradient / JavaScript
+-->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>微信公众号排版预览 — 暖色教程风</title>
+<style>
+  body { margin: 0; padding: 40px; background: #E8E0D8; }
+  .preview-wrapper {
+    max-width: 677px;
+    margin: 0 auto;
+    background: #FAFAF8;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.08);
+  }
+  .tip { background: #fff3cd; padding: 12px; margin-bottom: 20px; border-radius: 4px; font-size: 14px; user-select: none; -webkit-user-select: none; max-width: 677px; margin: 0 auto 20px; }
+</style>
+</head>
+<body>
+<div class="tip">选中下方内容 → 复制 → 粘贴到公众号编辑器</div>
+<div class="preview-wrapper">
+
+<!-- ========== 正文开始：以下内容复制到微信编辑器 ========== -->
+<section data-role="outer" style="background-color: #FAFAF8; color: #333333; padding: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+
+<!-- ==================== [组件1] 头图 Banner ==================== -->
+<!-- 橙色顶部装饰条 -->
+<section style="height: 4px; background-color: #FF6B35; font-size: 0; line-height: 0;">&nbsp;</section>
+<!-- 标签 + 标题区 -->
+<section style="padding: 32px 20px 8px;">
+  <!-- 标签行 -->
+  <p style="margin: 0 0 16px 0; padding: 0;">
+    <span style="font-size: 11px; font-weight: 600; color: #FF6B35; letter-spacing: 2px; font-family: -apple-system, sans-serif;">TUTORIAL</span>
+    <span style="font-size: 11px; color: #AAAAAA; margin-left: 8px;">2026.06.05</span>
+  </p>
+  <!-- 大标题 -->
+  <p style="margin: 0 0 12px 0; padding: 0;">
+    <span style="font-size: 28px; font-weight: 900; color: #1A1A1A; line-height: 1.3; font-family: -apple-system, sans-serif;">文章标题写在这里<br>可以换行显示</span>
+  </p>
+  <!-- 副标题 -->
+  <p style="margin: 0; padding: 0;">
+    <span style="font-size: 14px; color: #888888; line-height: 1.6;">一句话摘要，告诉读者这篇文章解决什么问题</span>
+  </p>
+</section>
+
+<!-- [组件] 橙色分割线 -->
+<section style="margin: 20px 20px 0;"><section style="height: 2px; background-color: #E8E0D8;"><section style="width: 40px; height: 2px; background-color: #FF6B35;"></section></section></section>
+
+<!-- ==================== [组件4] 正文段落 ==================== -->
+<section style="padding: 24px 20px 8px;">
+  <p style="margin: 0 0 16px 0; padding: 0; text-align: justify; line-height: 1.75; font-size: 15px; color: #333333; letter-spacing: 0.5px;">
+    这里是正文段落。正文使用 15px 字号，1.75 倍行高，两端对齐。颜色是深灰 #333333，不是纯黑，手机上阅读更舒服。
+  </p>
+  <p style="margin: 0 0 16px 0; padding: 0; text-align: justify; line-height: 1.75; font-size: 15px; color: #333333; letter-spacing: 0.5px;">
+    正文里可以<strong style="color: #FF6B35;">用橙色加粗强调重点</strong>，也可以<strong style="color: #1A1A1A;">用普通加粗</strong>。次要信息可以用<span style="color: #2D9CDB;">蓝色文字</span>标注，比如工具名、命令名。行内代码用 <span style="background-color: #F5F2ED; padding: 2px 6px; border-radius: 3px; font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 13px; color: #D14;">code format</span> 来标记。
+  </p>
+</section>
+
+<!-- ==================== [组件2] 一级标题 ==================== -->
+<section style="padding: 32px 20px 0;">
+  <!-- 大编号（半透明装饰） -->
+  <p style="margin: 0; padding: 0;">
+    <span style="font-size: 48px; font-weight: 900; color: rgba(255,107,53,0.12); line-height: 1; font-family: -apple-system, sans-serif;">01</span>
+  </p>
+  <!-- 标题文字 -->
+  <p style="margin: 0 0 4px 0; padding: 0;">
+    <span style="font-size: 22px; font-weight: 800; color: #1A1A1A; letter-spacing: -0.5px; line-height: 1.4; font-family: -apple-system, sans-serif;">一级标题写在这里</span>
+  </p>
+  <!-- 橙色下划线装饰 -->
+  <section style="width: 32px; height: 3px; background-color: #FF6B35; margin: 8px 0 0 0; border-radius: 2px; font-size: 0; line-height: 0;">&nbsp;</section>
+</section>
+
+<!-- [组件4] 正文段落 -->
+<section style="padding: 16px 20px 8px;">
+  <p style="margin: 0 0 16px 0; padding: 0; text-align: justify; line-height: 1.75; font-size: 15px; color: #333333; letter-spacing: 0.5px;">
+    一级标题下的正文内容。这里可以开始讲具体内容了，按照步骤一步一步来。
+  </p>
+</section>
+
+<!-- ==================== [组件3] 二级标题 ==================== -->
+<section style="padding: 20px 20px 0;">
+  <section style="border-left: 3px solid #FF6B35; padding-left: 12px;">
+    <p style="margin: 0; padding: 0;">
+      <span style="font-size: 17px; font-weight: 700; color: #1A1A1A; line-height: 1.4; font-family: -apple-system, sans-serif;">二级标题，橙色左边框</span>
+    </p>
+  </section>
+</section>
+
+<!-- [组件4] 正文段落 -->
+<section style="padding: 12px 20px 8px;">
+  <p style="margin: 0 0 16px 0; padding: 0; text-align: justify; line-height: 1.75; font-size: 15px; color: #333333; letter-spacing: 0.5px;">
+    二级标题下的正文。教程文章经常用到二级标题来组织步骤。
+  </p>
+</section>
+
+<!-- ==================== [组件6] 多图排版 — 单图 + 图注 ==================== -->
+<section style="padding: 12px 20px;">
+  <!-- 图片 -->
+  <p style="margin: 0 0 8px 0; padding: 0; text-align: center;">
+    <img src="https://placehold.co/677x400/FFF5EF/FF6B35?text=Single+Image" width="100%" style="display: block; border-radius: 6px; border: 1px solid #F0E8E0;" />
+  </p>
+  <!-- 图注 -->
+  <p style="margin: 0; padding: 0; text-align: center;">
+    <span style="font-size: 12px; color: #AAAAAA; letter-spacing: 0.3px;">图注：图片说明写在这里，居中浅灰</span>
+  </p>
+</section>
+
+<!-- ==================== [组件6] 多图排版 — 双图并排 ==================== -->
+<section style="padding: 12px 20px;">
+  <table width="100%" cellspacing="0" cellpadding="0" style="border-collapse: collapse;">
+    <tr>
+      <td width="49%" style="padding-right: 4px; vertical-align: top; border: none;">
+        <p style="margin: 0 0 6px 0; padding: 0;">
+          <img src="https://placehold.co/330x220/FFF5EF/FF6B35?text=Image+A" width="100%" style="display: block; border-radius: 6px; border: 1px solid #F0E8E0;" />
+        </p>
+        <p style="margin: 0; padding: 0; text-align: center;">
+          <span style="font-size: 12px; color: #AAAAAA;">图 A 说明</span>
+        </p>
+      </td>
+      <td width="2%" style="border: none;">&nbsp;</td>
+      <td width="49%" style="padding-left: 4px; vertical-align: top; border: none;">
+        <p style="margin: 0 0 6px 0; padding: 0;">
+          <img src="https://placehold.co/330x220/FFF5EF/2D9CDB?text=Image+B" width="100%" style="display: block; border-radius: 6px; border: 1px solid #F0E8E0;" />
+        </p>
+        <p style="margin: 0; padding: 0; text-align: center;">
+          <span style="font-size: 12px; color: #AAAAAA;">图 B 说明</span>
+        </p>
+      </td>
+    </tr>
+  </table>
+</section>
+
+<!-- ==================== [组件6] 多图排版 — 三图网格 ==================== -->
+<section style="padding: 12px 20px;">
+  <table width="100%" cellspacing="0" cellpadding="0" style="border-collapse: collapse;">
+    <tr>
+      <td width="32%" style="padding-right: 4px; vertical-align: top; border: none;">
+        <img src="https://placehold.co/210x210/FFF5EF/FF6B35?text=1" width="100%" style="display: block; border-radius: 6px; border: 1px solid #F0E8E0;" />
+      </td>
+      <td width="2%" style="border: none;">&nbsp;</td>
+      <td width="32%" style="padding-right: 4px; vertical-align: top; border: none;">
+        <img src="https://placehold.co/210x210/FFF5EF/2D9CDB?text=2" width="100%" style="display: block; border-radius: 6px; border: 1px solid #F0E8E0;" />
+      </td>
+      <td width="2%" style="border: none;">&nbsp;</td>
+      <td width="32%" style="vertical-align: top; border: none;">
+        <img src="https://placehold.co/210x210/FFF5EF/4CAF50?text=3" width="100%" style="display: block; border-radius: 6px; border: 1px solid #F0E8E0;" />
+      </td>
+    </tr>
+  </table>
+  <p style="margin: 8px 0 0 0; padding: 0; text-align: center;">
+    <span style="font-size: 12px; color: #AAAAAA;">三图网格说明，适合展示步骤截图或效果对比</span>
+  </p>
+</section>
+
+<!-- ==================== [组件5] 橙色分割线 ==================== -->
+<section style="margin: 20px 20px 0;"><section style="height: 2px; background-color: #E8E0D8;"><section style="width: 40px; height: 2px; background-color: #FF6B35;"></section></section></section>
+
+<!-- ==================== [组件2] 一级标题 02 ==================== -->
+<section style="padding: 32px 20px 0;">
+  <p style="margin: 0; padding: 0;">
+    <span style="font-size: 48px; font-weight: 900; color: rgba(255,107,53,0.12); line-height: 1; font-family: -apple-system, sans-serif;">02</span>
+  </p>
+  <p style="margin: 0 0 4px 0; padding: 0;">
+    <span style="font-size: 22px; font-weight: 800; color: #1A1A1A; letter-spacing: -0.5px; line-height: 1.4; font-family: -apple-system, sans-serif;">Q&A 和时间轴模块</span>
+  </p>
+  <section style="width: 32px; height: 3px; background-color: #FF6B35; margin: 8px 0 0 0; border-radius: 2px; font-size: 0; line-height: 0;">&nbsp;</section>
+</section>
+
+<!-- ==================== [组件7] Q&A 模块 ==================== -->
+<section style="padding: 16px 20px 8px;">
+  <!-- Q&A 卡片 1 -->
+  <section style="margin-bottom: 12px; border-radius: 8px; overflow: hidden; border: 1px solid #F0E8E0;">
+    <!-- 问题区 -->
+    <section style="background-color: #FFF5EF; padding: 16px 16px 12px;">
+      <table cellspacing="0" cellpadding="0" style="border-collapse: collapse;">
+        <tr>
+          <td width="28" style="vertical-align: top; border: none; padding-right: 10px;">
+            <section style="width: 24px; height: 24px; background-color: #FF6B35; border-radius: 50%; text-align: center; line-height: 24px;">
+              <span style="font-size: 13px; font-weight: 700; color: #FFFFFF; font-family: -apple-system, sans-serif;">Q</span>
+            </section>
+          </td>
+          <td style="vertical-align: middle; border: none;">
+            <p style="margin: 0; padding: 0;">
+              <span style="font-size: 16px; font-weight: 700; color: #1A1A1A; line-height: 1.5;">Claude Code 能替代程序员吗？</span>
+            </p>
+          </td>
+        </tr>
+      </table>
+    </section>
+    <!-- 回答区 -->
+    <section style="background-color: #FFFFFF; padding: 14px 16px 16px 54px;">
+      <p style="margin: 0; padding: 0;">
+        <span style="font-size: 14px; color: #333333; line-height: 1.75;">不能完全替代，但能大幅提升效率。它更像一个超强的配对编程搭档——帮你写样板代码、调 bug、做重构，但架构设计和核心逻辑还是需要人来把控。</span>
+      </p>
+    </section>
+  </section>
+
+  <!-- Q&A 卡片 2 -->
+  <section style="margin-bottom: 12px; border-radius: 8px; overflow: hidden; border: 1px solid #F0E8E0;">
+    <section style="background-color: #FFF5EF; padding: 16px 16px 12px;">
+      <table cellspacing="0" cellpadding="0" style="border-collapse: collapse;">
+        <tr>
+          <td width="28" style="vertical-align: top; border: none; padding-right: 10px;">
+            <section style="width: 24px; height: 24px; background-color: #FF6B35; border-radius: 50%; text-align: center; line-height: 24px;">
+              <span style="font-size: 13px; font-weight: 700; color: #FFFFFF; font-family: -apple-system, sans-serif;">Q</span>
+            </section>
+          </td>
+          <td style="vertical-align: middle; border: none;">
+            <p style="margin: 0; padding: 0;">
+              <span style="font-size: 16px; font-weight: 700; color: #1A1A1A; line-height: 1.5;">新手需要什么基础？</span>
+            </p>
+          </td>
+        </tr>
+      </table>
+    </section>
+    <section style="background-color: #FFFFFF; padding: 14px 16px 16px 54px;">
+      <p style="margin: 0; padding: 0;">
+        <span style="font-size: 14px; color: #333333; line-height: 1.75;">会基本的命令行操作就行。不用精通任何编程语言，因为 Claude 会帮你写代码。</span>
+      </p>
+    </section>
+  </section>
+</section>
+
+<!-- ==================== [组件8] 时间轴模块 ==================== -->
+<section style="padding: 16px 20px 8px;">
+  <!-- 时间轴标题 -->
+  <p style="margin: 0 0 4px 0; padding: 0;">
+    <span style="font-size: 17px; font-weight: 700; color: #1A1A1A;">操作时间轴</span>
+  </p>
+  <p style="margin: 0 0 16px 0; padding: 0;">
+    <span style="font-size: 13px; color: #888888;">跟着这个顺序做，半小时搞定</span>
+  </p>
+
+  <!-- 时间线节点 1 -->
+  <section style="padding: 0 0 20px 20px; border-left: 2px dashed #E8E0D8; margin-left: 8px;">
+    <p style="margin: -2px 0 0 -28px; padding: 0;">
+      <span style="display: inline-block; width: 14px; height: 14px; background-color: #FF6B35; border-radius: 50%; border: 2px solid #FAFAF8;">&nbsp;</span>
+    </p>
+    <p style="margin: 8px 0 2px 0; padding: 0;">
+      <span style="font-size: 12px; color: #FF6B35; font-weight: 600;">Step 1 · 安装</span>
+    </p>
+    <p style="margin: 0 0 8px 0; padding: 0;">
+      <span style="font-size: 15px; font-weight: 700; color: #1A1A1A;">安装 Claude Code CLI</span>
+    </p>
+    <p style="margin: 0; padding: 0;">
+      <span style="font-size: 14px; color: #333333; line-height: 1.7;">一行命令搞定：<span style="background-color: #F5F2ED; padding: 2px 6px; border-radius: 3px; font-family: 'SFMono-Regular', Consolas, monospace; font-size: 13px;">npm install -g @anthropic-ai/claude-code</span></span>
+    </p>
+  </section>
+
+  <!-- 时间线节点 2 -->
+  <section style="padding: 0 0 20px 20px; border-left: 2px dashed #E8E0D8; margin-left: 8px;">
+    <p style="margin: -2px 0 0 -28px; padding: 0;">
+      <span style="display: inline-block; width: 14px; height: 14px; background-color: #FF6B35; border-radius: 50%; border: 2px solid #FAFAF8;">&nbsp;</span>
+    </p>
+    <p style="margin: 8px 0 2px 0; padding: 0;">
+      <span style="font-size: 12px; color: #FF6B35; font-weight: 600;">Step 2 · 配置</span>
+    </p>
+    <p style="margin: 0 0 8px 0; padding: 0;">
+      <span style="font-size: 15px; font-weight: 700; color: #1A1A1A;">设置 API Key 和模型</span>
+    </p>
+    <p style="margin: 0; padding: 0;">
+      <span style="font-size: 14px; color: #333333; line-height: 1.7;">在项目根目录创建 <span style="background-color: #F5F2ED; padding: 2px 6px; border-radius: 3px; font-family: 'SFMono-Regular', Consolas, monospace; font-size: 13px;">.claude/settings.json</span> 配置文件。</span>
+    </p>
+  </section>
+
+  <!-- 时间线节点 3（末尾） -->
+  <section style="padding: 0 0 0 20px; margin-left: 8px;">
+    <p style="margin: -2px 0 0 -28px; padding: 0;">
+      <span style="display: inline-block; width: 14px; height: 14px; background-color: #4CAF50; border-radius: 50%; border: 2px solid #FAFAF8;">&nbsp;</span>
+    </p>
+    <p style="margin: 8px 0 2px 0; padding: 0;">
+      <span style="font-size: 12px; color: #4CAF50; font-weight: 600;">Step 3 · 完成</span>
+    </p>
+    <p style="margin: 0; padding: 0;">
+      <span style="font-size: 15px; font-weight: 700; color: #1A1A1A;">开始使用，尽情折腾</span>
+    </p>
+  </section>
+</section>
+
+<!-- ==================== [组件9] 列表模块 ==================== -->
+<section style="padding: 16px 20px 8px;">
+  <!-- 编号列表 -->
+  <p style="margin: 0 0 12px 0; padding: 0;">
+    <span style="font-size: 17px; font-weight: 700; color: #1A1A1A;">编号列表</span>
+  </p>
+  <section style="margin: 0 0 8px 0; padding: 8px 12px; background-color: #FFF8F0; border-radius: 6px;">
+    <table cellspacing="0" cellpadding="0" style="border-collapse: collapse;">
+      <tr>
+        <td width="28" style="vertical-align: top; border: none; padding-right: 8px;">
+          <span style="font-size: 18px; font-weight: 800; color: #FF6B35; font-family: -apple-system, sans-serif;">1</span>
+        </td>
+        <td style="vertical-align: top; border: none;">
+          <p style="margin: 0; padding: 2px 0;">
+            <span style="font-size: 15px; color: #333333; line-height: 1.7;"><strong style="color: #1A1A1A;">第一步标题</strong> — 具体说明文字写在这里，简洁明了。</span>
+          </p>
+        </td>
+      </tr>
+    </table>
+  </section>
+  <section style="margin: 0 0 8px 0; padding: 8px 12px; background-color: #FFF8F0; border-radius: 6px;">
+    <table cellspacing="0" cellpadding="0" style="border-collapse: collapse;">
+      <tr>
+        <td width="28" style="vertical-align: top; border: none; padding-right: 8px;">
+          <span style="font-size: 18px; font-weight: 800; color: #FF6B35; font-family: -apple-system, sans-serif;">2</span>
+        </td>
+        <td style="vertical-align: top; border: none;">
+          <p style="margin: 0; padding: 2px 0;">
+            <span style="font-size: 15px; color: #333333; line-height: 1.7;"><strong style="color: #1A1A1A;">第二步标题</strong> — 具体说明文字。</span>
+          </p>
+        </td>
+      </tr>
+    </table>
+  </section>
+  <section style="margin: 0 0 8px 0; padding: 8px 12px; background-color: #FFF8F0; border-radius: 6px;">
+    <table cellspacing="0" cellpadding="0" style="border-collapse: collapse;">
+      <tr>
+        <td width="28" style="vertical-align: top; border: none; padding-right: 8px;">
+          <span style="font-size: 18px; font-weight: 800; color: #FF6B35; font-family: -apple-system, sans-serif;">3</span>
+        </td>
+        <td style="vertical-align: top; border: none;">
+          <p style="margin: 0; padding: 2px 0;">
+            <span style="font-size: 15px; color: #333333; line-height: 1.7;"><strong style="color: #1A1A1A;">第三步标题</strong> — 具体说明文字。</span>
+          </p>
+        </td>
+      </tr>
+    </table>
+  </section>
+</section>
+
+<!-- 勾选列表 -->
+<section style="padding: 12px 20px 8px;">
+  <p style="margin: 0 0 12px 0; padding: 0;">
+    <span style="font-size: 17px; font-weight: 700; color: #1A1A1A;">勾选列表（适合踩坑清单）</span>
+  </p>
+  <p style="margin: 0 0 10px 0; padding: 0; font-size: 15px; color: #333333; line-height: 1.75;">
+    <span style="color: #4CAF50; font-weight: 700;">&#10003;</span>&nbsp;&nbsp;已验证可用的方法或工具
+  </p>
+  <p style="margin: 0 0 10px 0; padding: 0; font-size: 15px; color: #333333; line-height: 1.75;">
+    <span style="color: #4CAF50; font-weight: 700;">&#10003;</span>&nbsp;&nbsp;踩过的坑和解法
+  </p>
+  <p style="margin: 0; padding: 0; font-size: 15px; color: #333333; line-height: 1.75;">
+    <span style="color: #FF6B35; font-weight: 700;">&#10007;</span>&nbsp;&nbsp;不建议走的弯路（用橙叉标记）
+  </p>
+</section>
+
+<!-- ==================== [组件10] 金句/引用卡片 ==================== -->
+<section style="padding: 16px 20px;">
+  <section style="border-left: 3px solid #FF6B35; padding: 16px 20px; background-color: #FFF8F0; border-radius: 0 6px 6px 0;">
+    <p style="margin: 0 0 8px 0; padding: 0;">
+      <span style="font-size: 17px; font-weight: 700; color: #1A1A1A; line-height: 1.6; font-style: italic;">工具不重要，重要的是你想解决什么问题。</span>
+    </p>
+    <p style="margin: 0; padding: 0;">
+      <span style="font-size: 13px; color: #888888;">—— 来自实践的经验总结</span>
+    </p>
+  </section>
+</section>
+
+<!-- ==================== [组件11] 代码块 ==================== -->
+<section style="padding: 8px 20px;">
+  <section style="background-color: #2D2D2D; border-radius: 6px; overflow: hidden;">
+    <!-- 代码块标题栏 -->
+    <section style="background-color: #3A3A3A; padding: 8px 14px;">
+      <span style="font-size: 12px; color: #AAAAAA; font-family: 'SFMono-Regular', Consolas, monospace;">bash</span>
+    </section>
+    <!-- 代码内容 -->
+    <section style="padding: 14px 16px;">
+      <p style="margin: 0 0 4px 0; padding: 0; font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 13px; line-height: 1.7; color: #D4D4D4; white-space: pre-wrap; word-break: break-all;">
+        <span style="color: #D4D4D4;"># 安装 Claude Code</span>
+      </p>
+      <p style="margin: 0 0 4px 0; padding: 0; font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 13px; line-height: 1.7; color: #D4D4D4; white-space: pre-wrap; word-break: break-all;">
+        <span style="color: #D4D4D4;">npm install -g @anthropic-ai/claude-code</span>
+      </p>
+      <p style="margin: 0; padding: 0; font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 13px; line-height: 1.7; color: #D4D4D4; white-space: pre-wrap; word-break: break-all;">
+        <span style="color: #D4D4D4;">claude init</span>
+      </p>
+    </section>
+  </section>
+</section>
+
+<!-- ==================== [组件5] 橙色分割线 ==================== -->
+<section style="margin: 20px 20px 0;"><section style="height: 2px; background-color: #E8E0D8;"><section style="width: 40px; height: 2px; background-color: #FF6B35;"></section></section></section>
+
+<!-- ==================== [组件2] 一级标题 03 ==================== -->
+<section style="padding: 32px 20px 0;">
+  <p style="margin: 0; padding: 0;">
+    <span style="font-size: 48px; font-weight: 900; color: rgba(255,107,53,0.12); line-height: 1; font-family: -apple-system, sans-serif;">03</span>
+  </p>
+  <p style="margin: 0 0 4px 0; padding: 0;">
+    <span style="font-size: 22px; font-weight: 800; color: #1A1A1A; letter-spacing: -0.5px; line-height: 1.4; font-family: -apple-system, sans-serif;">尾部模块：作者 + 延伸阅读</span>
+  </p>
+  <section style="width: 32px; height: 3px; background-color: #FF6B35; margin: 8px 0 0 0; border-radius: 2px; font-size: 0; line-height: 0;">&nbsp;</section>
+</section>
+
+<section style="padding: 16px 20px 8px;">
+  <p style="margin: 0 0 16px 0; padding: 0; text-align: justify; line-height: 1.75; font-size: 15px; color: #333333; letter-spacing: 0.5px;">
+    正文内容到这里就差不多了，下面是固定尾部模块。
+  </p>
+</section>
+
+<!-- ==================== [组件12] 作者介绍卡 ==================== -->
+<section style="padding: 16px 20px;">
+  <section style="background-color: #FFF8F0; border-radius: 8px; padding: 24px 20px; border: 1px solid #F0E8E0;">
+    <table cellspacing="0" cellpadding="0" style="border-collapse: collapse;">
+      <tr>
+        <!-- 头像占位 -->
+        <td width="56" style="vertical-align: top; border: none; padding-right: 16px;">
+          <section style="width: 48px; height: 48px; background-color: #FF6B35; border-radius: 50%; text-align: center; line-height: 48px;">
+            <span style="font-size: 20px; color: #FFFFFF; font-weight: 700;">AI</span>
+          </section>
+        </td>
+        <!-- 信息区 -->
+        <td style="vertical-align: top; border: none;">
+          <p style="margin: 0 0 4px 0; padding: 0;">
+            <span style="font-size: 16px; font-weight: 700; color: #1A1A1A;">AI混子-俊</span>
+          </p>
+          <p style="margin: 0 0 8px 0; padding: 0;">
+            <span style="font-size: 13px; color: #888888; line-height: 1.5;">产品转型的技术博主，专注 AI 工具实战教程。<br>让每个人都能用上 AI，是我的小目标。</span>
+          </p>
+          <!-- 二维码提示 -->
+          <p style="margin: 0; padding: 0;">
+            <span style="font-size: 12px; color: #FF6B35;">长按关注 ↓</span>
+          </p>
+        </td>
+      </tr>
+    </table>
+  </section>
+</section>
+
+<!-- ==================== [组件13] 延伸阅读 ==================== -->
+<section style="padding: 8px 20px 16px;">
+  <p style="margin: 0 0 12px 0; padding: 0;">
+    <span style="font-size: 17px; font-weight: 700; color: #1A1A1A;">延伸阅读</span>
+  </p>
+  <!-- 阅读卡片 1 -->
+  <section style="margin: 0 0 8px 0; padding: 12px 14px; background-color: #FFFFFF; border: 1px solid #F0E8E0; border-radius: 6px;">
+    <table cellspacing="0" cellpadding="0" style="border-collapse: collapse;">
+      <tr>
+        <td width="24" style="vertical-align: top; border: none; padding-right: 8px;">
+          <span style="font-size: 14px; color: #FF6B35; font-weight: 700;">&#8594;</span>
+        </td>
+        <td style="vertical-align: top; border: none;">
+          <p style="margin: 0 0 2px 0; padding: 0;">
+            <span style="font-size: 14px; font-weight: 600; color: #1A1A1A;">相关文章标题一</span>
+          </p>
+          <p style="margin: 0; padding: 0;">
+            <span style="font-size: 12px; color: #888888;">一句话简介说明这篇文章讲了什么</span>
+          </p>
+        </td>
+      </tr>
+    </table>
+  </section>
+  <!-- 阅读卡片 2 -->
+  <section style="margin: 0 0 8px 0; padding: 12px 14px; background-color: #FFFFFF; border: 1px solid #F0E8E0; border-radius: 6px;">
+    <table cellspacing="0" cellpadding="0" style="border-collapse: collapse;">
+      <tr>
+        <td width="24" style="vertical-align: top; border: none; padding-right: 8px;">
+          <span style="font-size: 14px; color: #FF6B35; font-weight: 700;">&#8594;</span>
+        </td>
+        <td style="vertical-align: top; border: none;">
+          <p style="margin: 0 0 2px 0; padding: 0;">
+            <span style="font-size: 14px; font-weight: 600; color: #1A1A1A;">相关文章标题二</span>
+          </p>
+          <p style="margin: 0; padding: 0;">
+            <span style="font-size: 12px; color: #888888;">一句话简介</span>
+          </p>
+        </td>
+      </tr>
+    </table>
+  </section>
+  <!-- 阅读卡片 3 -->
+  <section style="margin: 0; padding: 12px 14px; background-color: #FFFFFF; border: 1px solid #F0E8E0; border-radius: 6px;">
+    <table cellspacing="0" cellpadding="0" style="border-collapse: collapse;">
+      <tr>
+        <td width="24" style="vertical-align: top; border: none; padding-right: 8px;">
+          <span style="font-size: 14px; color: #FF6B35; font-weight: 700;">&#8594;</span>
+        </td>
+        <td style="vertical-align: top; border: none;">
+          <p style="margin: 0 0 2px 0; padding: 0;">
+            <span style="font-size: 14px; font-weight: 600; color: #1A1A1A;">相关文章标题三</span>
+          </p>
+          <p style="margin: 0; padding: 0;">
+            <span style="font-size: 12px; color: #888888;">一句话简介</span>
+          </p>
+        </td>
+      </tr>
+    </table>
+  </section>
+</section>
+
+<!-- ==================== [组件14] 点赞引导 CTA ==================== -->
+<section style="padding: 16px 20px 32px;">
+  <section style="background-color: #FF6B35; border-radius: 8px; padding: 24px 20px; text-align: center;">
+    <p style="margin: 0 0 8px 0; padding: 0;">
+      <span style="font-size: 18px; font-weight: 700; color: #FFFFFF;">觉得有用？点个赞再走吧</span>
+    </p>
+    <p style="margin: 0 0 16px 0; padding: 0;">
+      <span style="font-size: 13px; color: rgba(255,255,255,0.8);">你的支持是我持续输出的最大动力</span>
+    </p>
+    <p style="margin: 0; padding: 0;">
+      <span style="font-size: 13px; color: rgba(255,255,255,0.6);">&#128077; 点赞 &nbsp;&nbsp; &#127760; 转发 &nbsp;&nbsp; &#128073; 在看</span>
+    </p>
+  </section>
+</section>
+
+<!-- ==================== [尾部] END 标记 ==================== -->
+<section style="padding: 0 20px 32px; text-align: center;">
+  <p style="margin: 0; padding: 0;">
+    <span style="font-size: 12px; color: #CCCCCC; letter-spacing: 4px;">- END -</span>
+  </p>
+</section>
+
+</section>
+<!-- ========== 正文结束 ========== -->
+
+</div>
+</body>
+</html>

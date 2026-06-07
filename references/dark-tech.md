@@ -72,7 +72,10 @@
 1. **主布局用 `<table>`**：外层用 `<table width="100%" cellspacing="0" cellpadding="0" border="0" style="border-collapse: collapse; border-spacing: 0;">`，每个章节是一个 `<tr><td>`，章节分隔带也是独立 `<tr><td>`
 2. **所有 `<td>` 加 `border: none`**：微信默认给 td 加边框，会出现白色细线
 3. **背景色用实色 hex，不用 `rgba()`**：微信不渲染 rgba 背景色（文字颜色的 rgba 可以用）
-4. **不用 `display: flex` / `gap`**：微信不支持，用嵌套 `<table>` 代替
+4. **不用 `display: flex` / `gap` / `inline-block`**：微信不支持，用嵌套 `<table>` 代替
 5. **不用 `linear-gradient`**：微信不支持，用实色代替
 6. **不用 `<section>` 做兄弟布局**：微信会在兄弟 section 间加不可控间隙；section 放在 `<td>` 内部作为卡片容器是安全的
 7. **分隔带行加 `font-size: 0; line-height: 0;`**：防止空行撑高
+8. **不用 `text-transform: uppercase`**：微信可能不渲染，直接写大写字母
+9. **`overflow: hidden` 部分支持**：配合圆角使用时，微信部分支持，如遇问题可移除
+10. **标签徽章用 `<table>` 包裹**：不用 `display: inline-block`，改用单单元格 table

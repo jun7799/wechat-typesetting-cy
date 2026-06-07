@@ -4,10 +4,11 @@
 
 ## 功能特性
 
-- **多模板支持** — 内置两套视觉风格，覆盖不同类型文章
+- **12 套视觉模板** — 覆盖教程、分析、新闻、文艺、科技等各种文章类型
 - **自动选模板** — 根据文章内容智能匹配最合适的模板
 - **全内联样式** — 生成的 HTML 完全兼容微信公众号编辑器
 - **浏览器预览** — 自动打开浏览器预览排版效果，所见即所得
+- **一键推送草稿箱** — 支持通过 API 直接推送到公众号草稿箱
 - **排版检查** — 对已有 HTML 进行规范性检查并给出改进建议
 
 ## 可用模板
@@ -16,6 +17,16 @@
 |------|----------|----------|
 | `blue-minimal` | 白底蓝色，衬线字体，杂志感 | 深度分析、思考、随笔、观点文 |
 | `dark-tech` | 黑底橙红，无衬线，卡片化 | 产品介绍、科技报道、数据驱动 |
+| `warm-tutorial` | 暖白底橙色，无衬线，教程风 | 教程、踩坑实录、工具推荐、step-by-step |
+| `indigo-porcelain` | 浅灰底靛蓝，衬线字体，科技人文 | 研究报告、数据分析、AI基础设施 |
+| `kraft-paper` | 卡其底深棕，衬线字体，手工文艺 | 个人随笔、踩坑记录、手作回忆 |
+| `swiss-blue` | 纯白底克莱因蓝，无衬线，瑞士国际风 | 产品发布、工具推荐、硬核技术文 |
+| `swiss-green` | 纯白底柠檬绿，无衬线，瑞士国际风 | 新工具体验、AI快讯、动态更新 |
+| `noir-gothic` | 纯黑底金色/暗红，衬线，暗黑哥特风 | 音乐评论、影评、创意写作、个人感悟 |
+| `ink-wash` | 宣纸底墨黑/朱砂红，宋体，水墨中国风 | 中国文化、国学、中医、节日内容 |
+| `fantasy-dream` | 薰衣草白底柔粉/紫，圆润无衬线，梦幻风 | 创意灵感、梦想故事、音乐分享、生活方式 |
+| `cyberpunk-neon` | 深蓝黑底霓虹青/粉，等宽+无衬线，赛博风 | AI前沿、Web3、黑客文化、编程文化 |
+| `retro-press` | 泛黄纸色墨黑/深红，旧衬线，复古报纸风 | 新闻周报、月度盘点、行业速递 |
 
 ## 安装使用
 
@@ -28,6 +39,22 @@ claude skill add --url https://github.com/CY-CHENYUE/wechat-typesetting-cy
 # 方式二：手动添加
 # 将本仓库克隆到本地，在 Claude Code 的 settings.json 中添加技能路径
 ```
+
+### 环境变量配置（草稿箱推送功能）
+
+如需使用「一键推送草稿箱」功能，需配置以下环境变量：
+
+```bash
+# Windows
+setx WECHAT_APPID "你的AppID"
+setx WECHAT_APPSECRET "你的AppSecret"
+
+# macOS/Linux
+export WECHAT_APPID="你的AppID"
+export WECHAT_APPSECRET="你的AppSecret"
+```
+
+> 在微信公众平台 → 基本配置 中获取 AppID 和 AppSecret，并设置 IP 白名单。
 
 ### 触发方式
 
@@ -54,12 +81,23 @@ wechat-typesetting-cy/
 ├── assets/
 │   ├── wechat-qr.jpg              # 联系二维码
 │   └── templates/                  # HTML 模板文件
-│       ├── blue-minimal.html      # 蓝色极简模板
-│       └── dark-tech.html         # 暗黑科技模板
+│       ├── blue-minimal.html
+│       ├── dark-tech.html
+│       ├── warm-tutorial.html
+│       ├── indigo-porcelain.html
+│       ├── kraft-paper.html
+│       ├── swiss-blue.html
+│       ├── swiss-green.html
+│       ├── noir-gothic.html
+│       ├── ink-wash.html
+│       ├── fantasy-dream.html
+│       ├── cyberpunk-neon.html
+│       └── retro-press.html
 ├── references/                     # 样式规范文档
 │   ├── guidelines.md              # 通用排版规范
-│   ├── blue-minimal.md            # 蓝色极简样式规范
-│   └── dark-tech.md               # 暗黑科技样式规范
+│   └── {模板名}.md               # 各模板样式规范
+├── scripts/
+│   └── upload_to_wechat.py        # 草稿箱上传脚本
 └── output/                         # 排版输出目录（不纳入版本控制）
 ```
 

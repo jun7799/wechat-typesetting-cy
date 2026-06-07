@@ -46,6 +46,7 @@
   <p style="margin: 0 0 4px 0; padding: 0;"><span style="font-size: 14px; color: rgba(240,239,235,0.6);">一句话描述产品定位</span></p>
   <p style="margin: 0 0 32px 0; padding: 0;"><span style="font-size: 12px; color: rgba(240,239,235,0.4);">补充说明文字写在这里</span></p>
   <!-- [组件] 三列数据栏（用嵌套 table 实现，不用 flex） -->
+  <!-- 注意: overflow:hidden 微信部分支持，如遇问题可移除 -->
   <table width="100%" cellspacing="0" cellpadding="0" style="border-collapse: collapse; border: 1px solid #1a1a1a; border-radius: 14px; overflow: hidden;">
     <tr>
       <td width="33%" style="background-color: #0f0f0f; padding: 20px 12px; text-align: center; border-right: 1px solid #1a1a1a;">
@@ -114,10 +115,14 @@
     <p style="margin: 0 0 4px 0; padding: 0;"><span style="font-size: 11px; color: #F44336;">01.27</span></p>
     <p style="margin: 0 0 6px 0; padding: 0;"><span style="font-size: 15px; font-weight: 700; color: #F0EFEB;">商标投诉，凌晨改名</span></p>
     <p style="margin: 0 0 8px 0; padding: 0;"><span style="font-size: 13px; color: rgba(240,239,235,0.5);">危机事件的描述文字。</span></p>
-    <!-- 标签徽章 — 背景用实色 -->
-    <section style="display: inline-block; background-color: #2a1212; border-radius: 4px; padding: 4px 10px;">
-      <span style="font-size: 11px; color: #F44336; font-weight: 600;">安全告警</span>
-    </section>
+    <!-- [组件] 标签徽章 — 用 table 代替 inline-block -->
+    <table cellspacing="0" cellpadding="0" style="border-collapse: collapse;">
+      <tr>
+        <td style="background-color: #2a1212; border-radius: 4px; padding: 4px 10px; border: none;">
+          <span style="font-size: 11px; color: #F44336; font-weight: 600;">安全告警</span>
+        </td>
+      </tr>
+    </table>
   </section>
 </td></tr>
 
@@ -170,10 +175,11 @@
   <p style="margin: 0 0 12px 0; padding: 0;"><span style="font-size: 24px; font-weight: 900; color: #FF4500;">理解它在哪里</span></p>
   <p style="margin: 0 0 24px 0; padding: 0;"><span style="font-size: 13px; color: rgba(240,239,235,0.4);">三个你可能亲历过的时刻，帮你感受现在的处境</span></p>
   <!-- FEELS LIKE 卡片 — 背景用实色 -->
+  <!-- 注意: overflow:hidden 微信部分支持，如遇问题可移除 -->
   <section style="margin: 0; border-radius: 8px; overflow: hidden;">
     <!-- 卡片头 — rgba(255,179,0,0.08) 在 #080808 上 → #1a1200 -->
     <section style="background-color: #1a1200; padding: 16px 20px;">
-      <p style="margin: 0 0 4px 0; padding: 0;"><span style="font-size: 9px; color: #FFB300; letter-spacing: 3px; text-transform: uppercase;">FEELS LIKE</span></p>
+      <p style="margin: 0 0 4px 0; padding: 0;"><span style="font-size: 9px; color: #FFB300; letter-spacing: 3px;">FEELS LIKE</span></p>
       <p style="margin: 0; padding: 0;"><span style="font-size: 16px; font-weight: 700; color: #F0EFEB;">2008年的 App Store</span></p>
     </section>
     <!-- 卡片体 — rgba(255,255,255,0.03) → #0f0f0f -->
