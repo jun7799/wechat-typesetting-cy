@@ -26,10 +26,20 @@
 
 <!-- ========== 正文开始：以下内容复制到微信编辑器 ========== -->
 
-<!-- [组件] 头部 Banner -->
-<section style="background-color: #0044FF; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; margin-bottom: 32px;">
-  <span style="color: #FFFFFF; font-size: 16px; font-weight: 700; font-family: 'Times New Roman', serif; letter-spacing: 1px;">2026</span>
-  <span style="color: #FFFFFF; font-size: 11px; font-weight: 400; font-family: 'Times New Roman', serif; letter-spacing: 3px; text-transform: uppercase;">YOUR ENGLISH SUBTITLE HERE</span>
+<!-- [组件] 头部 Banner（2026-08-25 改：flex→table 两端对齐；隐形边框同背景色 #0044FF 防微信灰框） -->
+<section style="background-color: #0044FF; padding: 16px 24px; margin-bottom: 32px;">
+  <table cellspacing="0" cellpadding="0" style="width: 100%; border-collapse: collapse; border: 2px solid #0044FF;">
+    <tbody>
+      <tr>
+        <td style="width: 50%; vertical-align: middle; text-align: left; border: 2px solid #0044FF;">
+          <span style="color: #FFFFFF; font-size: 16px; font-weight: 700; font-family: 'Times New Roman', serif; letter-spacing: 1px;">2026</span>
+        </td>
+        <td style="width: 50%; vertical-align: middle; text-align: right; border: 2px solid #0044FF;">
+          <span style="color: #FFFFFF; font-size: 11px; font-weight: 400; font-family: 'Times New Roman', serif; letter-spacing: 3px; text-transform: uppercase;">YOUR ENGLISH SUBTITLE HERE</span>
+        </td>
+      </tr>
+    </tbody>
+  </table>
 </section>
 
 <!-- [组件] 标签 + 大标题 + 副标题 -->
@@ -107,44 +117,50 @@
   </p>
 </section>
 
-<!-- [组件] 三栏信息卡片 -->
-<section style="display: flex; margin: 24px 24px; border: 1px solid #E8E8E8;">
-  <!-- 栏1 -->
-  <section style="flex: 1; padding: 20px 16px; text-align: center; border-right: 1px solid #E8E8E8;">
-    <p style="margin: 0 0 4px 0; padding: 0;">
-      <span style="font-size: 11px; font-weight: 600; color: #888888; letter-spacing: 2px; text-transform: uppercase; font-family: 'Times New Roman', serif;">KEYWORD</span>
-    </p>
-    <p style="margin: 0 0 6px 0; padding: 0;">
-      <span style="font-size: 18px; font-weight: 700; color: #000000; font-family: 'Times New Roman', serif;">关键词一</span>
-    </p>
-    <p style="margin: 0; padding: 0;">
-      <span style="font-size: 12px; color: #888888; font-family: 'Times New Roman', serif;">简要说明文字</span>
-    </p>
-  </section>
-  <!-- 栏2 -->
-  <section style="flex: 1; padding: 20px 16px; text-align: center; border-right: 1px solid #E8E8E8;">
-    <p style="margin: 0 0 4px 0; padding: 0;">
-      <span style="font-size: 11px; font-weight: 600; color: #888888; letter-spacing: 2px; text-transform: uppercase; font-family: 'Times New Roman', serif;">KEYWORD</span>
-    </p>
-    <p style="margin: 0 0 6px 0; padding: 0;">
-      <span style="font-size: 18px; font-weight: 700; color: #000000; font-family: 'Times New Roman', serif;">关键词二</span>
-    </p>
-    <p style="margin: 0; padding: 0;">
-      <span style="font-size: 12px; color: #888888; font-family: 'Times New Roman', serif;">简要说明文字</span>
-    </p>
-  </section>
-  <!-- 栏3 -->
-  <section style="flex: 1; padding: 20px 16px; text-align: center;">
-    <p style="margin: 0 0 4px 0; padding: 0;">
-      <span style="font-size: 11px; font-weight: 600; color: #888888; letter-spacing: 2px; text-transform: uppercase; font-family: 'Times New Roman', serif;">KEYWORD</span>
-    </p>
-    <p style="margin: 0 0 6px 0; padding: 0;">
-      <span style="font-size: 18px; font-weight: 700; color: #000000; font-family: 'Times New Roman', serif;">关键词三</span>
-    </p>
-    <p style="margin: 0; padding: 0;">
-      <span style="font-size: 12px; color: #888888; font-family: 'Times New Roman', serif;">简要说明文字</span>
-    </p>
-  </section>
+<!-- [组件] 三栏信息卡片（2026-08-25 改：flex→table，微信安卓端 flex 不稳；table 显式边框，防微信强加默认灰框） -->
+<section style="padding: 0 24px; margin: 24px 0;">
+  <table cellspacing="0" cellpadding="0" style="width: 100%; border-collapse: collapse; border: 1px solid #E8E8E8;">
+    <tbody>
+      <tr>
+        <!-- 栏1 -->
+        <td style="width: 33.33%; padding: 20px 16px; text-align: center; vertical-align: top; border-right: 1px solid #E8E8E8;">
+          <p style="margin: 0 0 4px 0; padding: 0;">
+            <span style="font-size: 11px; font-weight: 600; color: #888888; letter-spacing: 2px; text-transform: uppercase; font-family: 'Times New Roman', serif;">KEYWORD</span>
+          </p>
+          <p style="margin: 0 0 6px 0; padding: 0;">
+            <span style="font-size: 18px; font-weight: 700; color: #000000; font-family: 'Times New Roman', serif;">关键词一</span>
+          </p>
+          <p style="margin: 0; padding: 0;">
+            <span style="font-size: 12px; color: #888888; font-family: 'Times New Roman', serif;">简要说明文字</span>
+          </p>
+        </td>
+        <!-- 栏2 -->
+        <td style="width: 33.33%; padding: 20px 16px; text-align: center; vertical-align: top; border-right: 1px solid #E8E8E8;">
+          <p style="margin: 0 0 4px 0; padding: 0;">
+            <span style="font-size: 11px; font-weight: 600; color: #888888; letter-spacing: 2px; text-transform: uppercase; font-family: 'Times New Roman', serif;">KEYWORD</span>
+          </p>
+          <p style="margin: 0 0 6px 0; padding: 0;">
+            <span style="font-size: 18px; font-weight: 700; color: #000000; font-family: 'Times New Roman', serif;">关键词二</span>
+          </p>
+          <p style="margin: 0; padding: 0;">
+            <span style="font-size: 12px; color: #888888; font-family: 'Times New Roman', serif;">简要说明文字</span>
+          </p>
+        </td>
+        <!-- 栏3 -->
+        <td style="width: 33.34%; padding: 20px 16px; text-align: center; vertical-align: top;">
+          <p style="margin: 0 0 4px 0; padding: 0;">
+            <span style="font-size: 11px; font-weight: 600; color: #888888; letter-spacing: 2px; text-transform: uppercase; font-family: 'Times New Roman', serif;">KEYWORD</span>
+          </p>
+          <p style="margin: 0 0 6px 0; padding: 0;">
+            <span style="font-size: 18px; font-weight: 700; color: #000000; font-family: 'Times New Roman', serif;">关键词三</span>
+          </p>
+          <p style="margin: 0; padding: 0;">
+            <span style="font-size: 12px; color: #888888; font-family: 'Times New Roman', serif;">简要说明文字</span>
+          </p>
+        </td>
+      </tr>
+    </tbody>
+  </table>
 </section>
 
 <!-- [组件] 目录/问题列表卡片 -->
@@ -153,33 +169,37 @@
   <p style="margin: 0 0 16px 0; padding: 0;">
     <span style="font-size: 12px; font-weight: 600; color: #0044FF; letter-spacing: 3px; text-transform: uppercase; font-family: 'Times New Roman', serif;">CONTENTS</span>
   </p>
-  <!-- 目录两列布局 -->
-  <section style="display: flex;">
-    <!-- 左列 -->
-    <section style="flex: 1; padding-right: 12px;">
-      <p style="margin: 0 0 12px 0; padding: 0; font-size: 13px; color: #333333; line-height: 1.6; font-family: 'Times New Roman', serif;">
-        <span style="color: #0044FF; font-weight: 700;">01</span>&nbsp;&nbsp;第一章标题写在这里
-      </p>
-      <p style="margin: 0 0 12px 0; padding: 0; font-size: 13px; color: #333333; line-height: 1.6; font-family: 'Times New Roman', serif;">
-        <span style="color: #0044FF; font-weight: 700;">02</span>&nbsp;&nbsp;第二章标题写在这里
-      </p>
-      <p style="margin: 0 0 12px 0; padding: 0; font-size: 13px; color: #333333; line-height: 1.6; font-family: 'Times New Roman', serif;">
-        <span style="color: #0044FF; font-weight: 700;">03</span>&nbsp;&nbsp;第三章标题写在这里
-      </p>
-    </section>
-    <!-- 右列 -->
-    <section style="flex: 1; padding-left: 12px;">
-      <p style="margin: 0 0 12px 0; padding: 0; font-size: 13px; color: #333333; line-height: 1.6; font-family: 'Times New Roman', serif;">
-        <span style="color: #0044FF; font-weight: 700;">04</span>&nbsp;&nbsp;第四章标题写在这里
-      </p>
-      <p style="margin: 0 0 12px 0; padding: 0; font-size: 13px; color: #333333; line-height: 1.6; font-family: 'Times New Roman', serif;">
-        <span style="color: #0044FF; font-weight: 700;">05</span>&nbsp;&nbsp;第五章标题写在这里
-      </p>
-      <p style="margin: 0 0 12px 0; padding: 0; font-size: 13px; color: #333333; line-height: 1.6; font-family: 'Times New Roman', serif;">
-        <span style="color: #0044FF; font-weight: 700;">06</span>&nbsp;&nbsp;第六章标题写在这里
-      </p>
-    </section>
-  </section>
+  <!-- 目录两列布局（2026-08-25 改：flex→table + 同色隐形边框 #F7F7F7，防微信强加灰框） -->
+  <table cellspacing="0" cellpadding="0" style="width: 100%; border-collapse: collapse; border: 2px solid #F7F7F7;">
+    <tbody>
+      <tr>
+        <!-- 左列 -->
+        <td style="width: 50%; padding-right: 12px; vertical-align: top; border: 2px solid #F7F7F7;">
+          <p style="margin: 0 0 12px 0; padding: 0; font-size: 13px; color: #333333; line-height: 1.6; font-family: 'Times New Roman', serif;">
+            <span style="color: #0044FF; font-weight: 700;">01</span>&nbsp;&nbsp;第一章标题写在这里
+          </p>
+          <p style="margin: 0 0 12px 0; padding: 0; font-size: 13px; color: #333333; line-height: 1.6; font-family: 'Times New Roman', serif;">
+            <span style="color: #0044FF; font-weight: 700;">02</span>&nbsp;&nbsp;第二章标题写在这里
+          </p>
+          <p style="margin: 0 0 12px 0; padding: 0; font-size: 13px; color: #333333; line-height: 1.6; font-family: 'Times New Roman', serif;">
+            <span style="color: #0044FF; font-weight: 700;">03</span>&nbsp;&nbsp;第三章标题写在这里
+          </p>
+        </td>
+        <!-- 右列 -->
+        <td style="width: 50%; padding-left: 12px; vertical-align: top; border: 2px solid #F7F7F7;">
+          <p style="margin: 0 0 12px 0; padding: 0; font-size: 13px; color: #333333; line-height: 1.6; font-family: 'Times New Roman', serif;">
+            <span style="color: #0044FF; font-weight: 700;">04</span>&nbsp;&nbsp;第四章标题写在这里
+          </p>
+          <p style="margin: 0 0 12px 0; padding: 0; font-size: 13px; color: #333333; line-height: 1.6; font-family: 'Times New Roman', serif;">
+            <span style="color: #0044FF; font-weight: 700;">05</span>&nbsp;&nbsp;第五章标题写在这里
+          </p>
+          <p style="margin: 0 0 12px 0; padding: 0; font-size: 13px; color: #333333; line-height: 1.6; font-family: 'Times New Roman', serif;">
+            <span style="color: #0044FF; font-weight: 700;">06</span>&nbsp;&nbsp;第六章标题写在这里
+          </p>
+        </td>
+      </tr>
+    </tbody>
+  </table>
 </section>
 
 <!-- [组件] 蓝色分割线 -->

@@ -69,13 +69,15 @@
 ## 微信适配规则（重要）
 以下是在微信公众号编辑器中踩过的坑，**必须遵守**：
 
-1. **主布局用 `<table>`**：外层用 `<table width="100%" cellspacing="0" cellpadding="0" border="0" style="border-collapse: collapse; border-spacing: 0;">`，每个章节是一个 `<tr><td>`，章节分隔带也是独立 `<tr><td>`
-2. **所有 `<td>` 加 `border: none`**：微信默认给 td 加边框，会出现白色细线
+1. **主布局用 `<section>` 嵌套**：外层用 `<section data-role="outer">`，每个章节是一个独立的 `<section>`，章节分隔带也是独立 `<section>`。**绝不能用 `<table>` 做主布局**——微信 API 上传时会破坏 table 主布局，导致白线、背景丢失、结构错乱
+2. **`<table>` 仅用于数据展示**：三列数据栏、排名列表、标签徽章等实际表格数据可以用 `<table>`，但必须是局部组件，不能作为页面骨架
 3. **背景色用实色 hex，不用 `rgba()`**：微信不渲染 rgba 背景色（文字颜色的 rgba 可以用）
-4. **不用 `display: flex` / `gap` / `inline-block`**：微信不支持，用嵌套 `<table>` 代替
+4. **不用 `display: flex` / `gap` / `inline-block`**：微信不支持，并排布局用嵌套 `<table>` 代替
 5. **不用 `linear-gradient`**：微信不支持，用实色代替
-6. **不用 `<section>` 做兄弟布局**：微信会在兄弟 section 间加不可控间隙；section 放在 `<td>` 内部作为卡片容器是安全的
-7. **分隔带行加 `font-size: 0; line-height: 0;`**：防止空行撑高
+6. **不用 `overflow: hidden`**：微信部分不支持，如遇圆角裁切问题优先移除
+7. **分隔带用 `<section>` + padding**：`<section style="background-color: #0d0d0d; padding: 8px 0; font-size: 0; line-height: 0;">`，不要用 `height` 属性（微信忽略 height）
 8. **不用 `text-transform: uppercase`**：微信可能不渲染，直接写大写字母
-9. **`overflow: hidden` 部分支持**：配合圆角使用时，微信部分支持，如遇问题可移除
+9. **不用 HTML 实体**：`&middot;` 等 HTML 实体在微信 API 上传时可能被篡改，直接用 Unicode 字符 `·`
 10. **标签徽章用 `<table>` 包裹**：不用 `display: inline-block`，改用单单元格 table
+11. **`border: none` 在微信无效**：微信会忽略这个简写，如需无边框用 `border-top: 0; border-right: 0; border-bottom: 0; border-left: 0;` 或直接不设 border 属性
+12. **`height` 属性被微信忽略**：所有间距控制一律用 `padding`

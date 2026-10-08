@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>微信公众号排版 · 13 套风格模板总览</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif;
+    background: #f5f5f7;
+    color: #1d1d1f;
+    padding: 56px 32px 40px;
+  }
+  .header {
+    text-align: center;
+    max-width: 1440px;
+    margin: 0 auto 40px;
+  }
+  .header h1 {
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    margin-bottom: 10px;
+  }
+  .header p {
+    font-size: 15px;
+    color: #86868b;
+    line-height: 1.6;
+  }
+  .header .count {
+    display: inline-block;
+    background: #002fa7;
+    color: #fff;
+    padding: 3px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 14px;
+    letter-spacing: 0.5px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    max-width: 1440px;
+    margin: 0 auto;
+  }
+  .card {
+    background: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 2px 14px rgba(0, 0, 0, 0.06);
+    display: flex;
+    flex-direction: column;
+  }
+  .card-head {
+    padding: 13px 16px 11px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  }
+  .card-head .zh {
+    font-size: 15px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .card-head .en {
+    font-size: 11px;
+    color: #a1a1a6;
+    font-family: 'SF Mono', Consolas, monospace;
+  }
+  .badge-new {
+    font-size: 10px;
+    font-weight: 700;
+    color: #fff;
+    background: #ff6b35;
+    padding: 2px 7px;
+    border-radius: 10px;
+    letter-spacing: 0.5px;
+  }
+  .frame {
+    width: 100%;
+    height: 840px;
+    border: 0;
+    display: block;
+    pointer-events: none;
+  }
+  .footer {
+    text-align: center;
+    max-width: 1440px;
+    margin: 40px auto 0;
+    color: #a1a1a6;
+    font-size: 13px;
+  }
+  .footer code {
+    font-family: 'SF Mono', Consolas, monospace;
+    color: #002fa7;
+  }
+  @media (max-width: 1100px) {
+    .grid { grid-template-columns: repeat(3, 1fr); }
+  }
+  @media (max-width: 820px) {
+    .grid { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>微信公众号排版 · 风格模板总览</h1>
+  <p>同一篇文章，13 种视觉风格 —— 从瑞士国际主义到水墨中国风，覆盖科技 / 教程 / 人文全类型</p>
+  <div class="count">13 Templates</div>
+</div>
+
+<div class="grid">
+
+  <div class="card">
+    <div class="card-head"><span class="zh">克莱因蓝</span><span class="en">swiss-blue</span></div>
+    <iframe class="frame" src="assets/templates/swiss-blue.html" scrolling="no"></iframe>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><span class="zh">柠檬绿</span><span class="en">swiss-green</span></div>
+    <iframe class="frame" src="assets/templates/swiss-green.html" scrolling="no"></iframe>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><span class="zh">杂志风格</span><span class="en">blue-minimal</span></div>
+    <iframe class="frame" src="assets/templates/blue-minimal.html" scrolling="no"></iframe>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><span class="zh">靛青瓷</span><span class="en">indigo-porcelain</span></div>
+    <iframe class="frame" src="assets/templates/indigo-porcelain.html" scrolling="no"></iframe>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><span class="zh">水墨中国风</span><span class="en">ink-wash</span></div>
+    <iframe class="frame" src="assets/templates/ink-wash.html" scrolling="no"></iframe>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><span class="zh">暖色教程风</span><span class="en">warm-tutorial</span></div>
+    <iframe class="frame" src="assets/templates/warm-tutorial.html" scrolling="no"></iframe>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><span class="zh">牛皮纸</span><span class="en">kraft-paper</span></div>
+    <iframe class="frame" src="assets/templates/kraft-paper.html" scrolling="no"></iframe>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><span class="zh">复古报纸风</span><span class="en">retro-press</span></div>
+    <iframe class="frame" src="assets/templates/retro-press.html" scrolling="no"></iframe>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><span class="zh">单色灰 <span class="badge-new">NEW</span></span><span class="en">mono-gray</span></div>
+    <iframe class="frame" src="assets/templates/mono-gray.html" scrolling="no"></iframe>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><span class="zh">暗黑科技风</span><span class="en">dark-tech</span></div>
+    <iframe class="frame" src="assets/templates/dark-tech.html" scrolling="no"></iframe>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><span class="zh">赛博霓虹风</span><span class="en">cyberpunk-neon</span></div>
+    <iframe class="frame" src="assets/templates/cyberpunk-neon.html" scrolling="no"></iframe>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><span class="zh">暗黑哥特风</span><span class="en">noir-gothic</span></div>
+    <iframe class="frame" src="assets/templates/noir-gothic.html" scrolling="no"></iframe>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><span class="zh">范特西梦幻风</span><span class="en">fantasy-dream</span></div>
+    <iframe class="frame" src="assets/templates/fantasy-dream.html" scrolling="no"></iframe>
+  </div>
+
+</div>
+
+<div class="footer">
+  wechat-typesetting-cy · <code>assets/templates/</code> · 13 套模板即取即用
+</div>
+
+</body>
+</html>

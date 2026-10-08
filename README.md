@@ -2,9 +2,13 @@
 
 将纯文本或 Markdown 自动转换为精美排版的 HTML，直接复制粘贴到公众号编辑器即可发布。
 
+![13 套风格模板总览](assets/preview-13-templates.png)
+
+> 上图为 13 套模板的真实渲染效果（本地克隆后打开 `preview.html` 可交互浏览）
+
 ## 功能特性
 
-- **12 套视觉模板** — 覆盖教程、分析、新闻、文艺、科技等各种文章类型
+- **13 套视觉模板** — 覆盖教程、分析、新闻、文艺、科技、极简等各种文章类型
 - **自动选模板** — 根据文章内容智能匹配最合适的模板
 - **全内联样式** — 生成的 HTML 完全兼容微信公众号编辑器
 - **浏览器预览** — 自动打开浏览器预览排版效果，所见即所得
@@ -16,6 +20,7 @@
 | 模板 | 视觉风格 | 适合内容 |
 |------|----------|----------|
 | `blue-minimal` | 白底蓝色，衬线字体，杂志感 | 深度分析、思考、随笔、观点文 |
+| `mono-gray` | 白底墨黑灰单色系，无衬线，瑞士极简 | 深度观点、分析、评论，极简党首选 |
 | `dark-tech` | 黑底橙红，无衬线，卡片化 | 产品介绍、科技报道、数据驱动 |
 | `warm-tutorial` | 暖白底橙色，无衬线，教程风 | 教程、踩坑实录、工具推荐、step-by-step |
 | `indigo-porcelain` | 浅灰底靛蓝，衬线字体，科技人文 | 研究报告、数据分析、AI基础设施 |
@@ -78,11 +83,15 @@ export WECHAT_APPSECRET="你的AppSecret"
 wechat-typesetting-cy/
 ├── SKILL.md                        # Claude Code 技能定义
 ├── README.md
+├── preview.html                    # 13 套模板总览预览页
+├── showcase.html                   # 模板风格色卡展示
 ├── assets/
+│   ├── preview-13-templates.png   # README 总览大图
 │   ├── wechat-qr.jpg              # 联系二维码
 │   └── templates/                  # HTML 模板文件
 │       ├── blue-minimal.html
 │       ├── dark-tech.html
+│       ├── mono-gray.html
 │       ├── warm-tutorial.html
 │       ├── indigo-porcelain.html
 │       ├── kraft-paper.html
@@ -92,12 +101,14 @@ wechat-typesetting-cy/
 │       ├── ink-wash.html
 │       ├── fantasy-dream.html
 │       ├── cyberpunk-neon.html
-│       └── retro-press.html
+│       ├── retro-press.html
+│       └── images/                 # 模板内引用图片
 ├── references/                     # 样式规范文档
 │   ├── guidelines.md              # 通用排版规范
 │   └── {模板名}.md               # 各模板样式规范
 ├── scripts/
-│   └── upload_to_wechat.py        # 草稿箱上传脚本
+│   ├── upload_to_wechat.py        # 草稿箱上传脚本
+│   └── wechat_publish_server.py   # 服务器中转发布（固定 IP 白名单方案）
 └── output/                         # 排版输出目录（不纳入版本控制）
 ```
 

@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>微信公众号排版模板展示</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, 'PingFang SC', 'Noto Sans SC', sans-serif;
+    background: #f0f0f0;
+    color: #333;
+    padding: 40px 20px;
+  }
+  .header {
+    text-align: center;
+    max-width: 1200px;
+    margin: 0 auto 48px;
+  }
+  .header h1 {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 8px;
+    letter-spacing: -0.5px;
+  }
+  .header p {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.6;
+  }
+  .header .count {
+    display: inline-block;
+    background: #002FA7;
+    color: #fff;
+    padding: 2px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 12px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 32px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  .card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.06);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+  }
+  .card-header {
+    padding: 16px 20px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .card-header .name {
+    font-size: 16px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .card-header .name code {
+    font-size: 12px;
+    background: #f0f0f0;
+    padding: 2px 8px;
+    border-radius: 4px;
+    color: #555;
+    font-weight: 500;
+  }
+  .colors {
+    display: flex;
+    gap: 4px;
+  }
+  .colors span {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 2px solid rgba(0,0,0,0.08);
+  }
+  .preview {
+    padding: 0 16px 16px;
+  }
+  .preview-frame {
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid rgba(0,0,0,0.06);
+  }
+  .card-tags {
+    padding: 12px 20px 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .card-tags span {
+    font-size: 12px;
+    padding: 3px 10px;
+    border-radius: 20px;
+    background: #f5f5f5;
+    color: #666;
+  }
+  .footer {
+    text-align: center;
+    max-width: 1200px;
+    margin: 48px auto 0;
+    padding: 24px;
+    color: #999;
+    font-size: 13px;
+  }
+  .footer a { color: #002FA7; text-decoration: none; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>🎨 微信公众号排版模板</h1>
+  <p>wechat-typesetting-cy — 12 套视觉风格模板，覆盖各种文章类型</p>
+  <div class="count">12 Templates</div>
+</div>
+
+<div class="grid">
+
+<!-- ========== 1. blue-minimal ========== -->
+<div class="card">
+  <div class="card-header">
+    <div class="name">蓝色杂志 <code>blue-minimal</code></div>
+    <div class="colors">
+      <span style="background:#0044FF"></span>
+      <span style="background:#fff"></span>
+      <span style="background:#1A1A1A"></span>
+    </div>
+  </div>
+  <div class="preview">
+    <div class="preview-frame">
+      <div style="background:#fff; padding:20px 16px;">
+        <p style="margin:0 0 4px; font-size:11px; color:#0044FF; font-weight:600; letter-spacing:1px;">深度思考</p>
+        <p style="margin:0 0 12px; font-size:18px; font-weight:800; color:#000; line-height:1.3; font-family:'Times New Roman',serif;">为什么我们需要<br>重新审视效率</p>
+        <div style="width:100%; height:1px; background:#0044FF; margin:0 0 14px;"></div>
+        <p style="margin:0 0 2px; font-size:36px; font-weight:900; color:rgba(0,68,255,0.1); line-height:1; font-family:'Times New Roman',serif;">01</p>
+        <p style="margin:0 0 10px; font-size:15px; font-weight:800; color:#000; font-family:'Times New Roman',serif;">效率的迷思</p>
+        <p style="margin:0 0 10px; font-size:13px; color:#1A1A1A; line-height:1.7; font-family:'Times New Roman',serif;">我们追求效率的本质，不是为了做更多的事情，而是为了有更多的时间去做真正重要的事情。</p>
+        <div style="background:#E8EDFF; border-left:3px solid #0044FF; padding:10px 12px; margin:0 0 10px;">
+          <p style="margin:0; font-size:13px; color:#0044FF; font-style:italic; font-family:'Times New Roman',serif; line-height:1.6;">效率不是目的，自由才是。</p>
+        </div>
+        <p style="margin:0; text-align:center; font-size:12px; color:#999; letter-spacing:2px;">- END -</p>
+      </div>
+    </div>
+  </div>
+  <div class="card-tags">
+    <span>深度分析</span><span>思考</span><span>随笔</span><span>观点文</span>
+  </div>
+</div>
+
+<!-- ========== 2. dark-tech ========== -->
+<div class="card">
+  <div class="card-header">
+    <div class="name">暗黑科技 <code>dark-tech</code></div>
+    <div class="colors">
+      <span style="background:#FF4500"></span>
+      <span style="background:#080808"></span>
+      <span style="background:#F0EFEB"></span>
+    </div>
+  </div>
+  <div class="preview">
+    <div class="preview-frame">
+      <div style="background:#080808; padding:20px 16px;">
+        <p style="margin:0 0 4px; font-size:11px; color:#FF4500; font-weight:600; letter-spacing:2px;">PRODUCT</p>
+        <p style="margin:0 0 12px; font-size:18px; font-weight:900; color:#F0EFEB; line-height:1.3;">AI Agent 正在<br>重新定义生产力</p>
+        <table cellpadding="0" cellspacing="0" width="100%" style="margin:0 0 12px;">
+          <tr>
+            <td style="text-align:center; padding:8px 0; border:none;">
+              <p style="margin:0; font-size:20px; font-weight:900; color:#FF4500;">10x</p>
+              <p style="margin:2px 0 0; font-size:10px; color:#888;">效率提升</p>
+            </td>
+            <td style="text-align:center; padding:8px 0; border:none;">
+              <p style="margin:0; font-size:20px; font-weight:900; color:#FF4500;">300M</p>
+              <p style="margin:2px 0 0; font-size:10px; color:#888;">全球用户</p>
+            </td>
+            <td style="text-align:center; padding:8px 0; border:none;">
+              <p style="margin:0; font-size:20px; font-weight:900; color:#FF4500;">2026</p>
+              <p style="margin:2px 0 0; font-size:10px; color:#888;">元年</p>
+            </td>
+          </tr>
+        </table>
+        <p style="margin:0 0 12px; font-size:15px; color:#F0EFEB; line-height:1.6; font-weight:900;">它不是聊天机器人<span style="color:#FF4500;">，它是你电脑里的 AI 员工</span></p>
+        <div style="border-left:3px solid #4ade80; padding:8px 12px; background:#111;">
+          <p style="margin:0; font-size:10px; color:#4ade80; font-weight:600; letter-spacing:1px;">CAPABILITY</p>
+          <p style="margin:4px 0 0; font-size:12px; color:#F0EFEB; line-height:1.5;">自动写代码、调试、部署一条龙完成</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="card-tags">
+    <span>产品介绍</span><span>科技报道</span><span>数据驱动</span>
+  </div>
+</div>
+
+<!-- ========== 3. warm-tutorial ========== -->
+<div class="card">
+  <div class="card-header">
+    <div class="name">暖色教程 <code>warm-tutorial</code></div>
+    <div class="colors">
+      <span style="background:#FF6B35"></span>
+      <span style="background:#FAFAF8"></span>
+      <span style="background:#333333"></span>
+    </div>
+  </div>
+  <div class="preview">
+    <div class="preview-frame">
+      <div style="background:#FAFAF8; padding:20px 16px;">
+        <div style="height:3px; background:#FF6B35; width:100%; margin:0 0 12px;"></div>
+        <p style="margin:0 0 4px; font-size:11px; color:#FF6B35; font-weight:600; letter-spacing:1px;">手把手教程</p>
+        <p style="margin:0 0 12px; font-size:18px; font-weight:800; color:#1A1A1A; line-height:1.3;">5 分钟搭建你的<br>第一个 AI Agent</p>
+        <p style="margin:0 0 2px; font-size:36px; font-weight:900; color:rgba(255,107,53,0.12); line-height:1;">01</p>
+        <p style="margin:0 0 4px; font-size:15px; font-weight:800; color:#1A1A1A;">安装环境</p>
+        <div style="width:32px; height:3px; background:#FF6B35; margin:0 0 10px; border-radius:2px;"></div>
+        <p style="margin:0 0 10px; font-size:13px; color:#333; line-height:1.7;">先确保你装了 Python 3.10+，然后一行命令搞定：</p>
+        <div style="background:#2D2D2D; border-radius:6px; padding:10px 12px; margin:0 0 10px;">
+          <p style="margin:0 0 4px; font-size:10px; color:#888;">Terminal</p>
+          <p style="margin:0; font-size:12px; color:#e0e0e0; font-family:Consolas,monospace;">pip install agent-framework</p>
+        </div>
+        <div style="border-left:3px solid #FF6B35; padding:8px 12px; background:#fff8f5; margin:0 0 10px;">
+          <p style="margin:0; font-size:12px; color:#333; line-height:1.5;">💡 <strong>踩坑提醒</strong>：别用 conda 装，会有依赖冲突</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="card-tags">
+    <span>教程</span><span>踩坑实录</span><span>工具推荐</span><span>step-by-step</span>
+  </div>
+</div>
+
+<!-- ========== 4. indigo-porcelain ========== -->
+<div class="card">
+  <div class="card-header">
+    <div class="name">靛蓝研究 <code>indigo-porcelain</code></div>
+    <div class="colors">
+      <span style="background:#315d93"></span>
+      <span style="background:#f2f4f5"></span>
+      <span style="background:#0a1f3d"></span>
+    </div>
+  </div>
+  <div class="preview">
+    <div class="preview-frame">
+      <div style="background:#f2f4f5; padding:20px 16px;">
+        <div style="height:3px; background:#315d93; width:100%; margin:0 0 12px;"></div>
+        <p style="margin:0 0 4px; font-size:11px; color:#315d93; font-weight:600; letter-spacing:1px;">研究报告</p>
+        <p style="margin:0 0 12px; font-size:18px; font-weight:700; color:#0a1f3d; line-height:1.3; font-family:'Noto Serif SC','SimSun',serif;">大模型基础设施<br>发展趋势分析</p>
+        <p style="margin:0 0 2px; font-size:36px; font-weight:700; color:rgba(49,93,147,0.10); line-height:1;">01</p>
+        <p style="margin:0 0 4px; font-size:15px; font-weight:700; color:#0a1f3d; font-family:'Noto Serif SC','SimSun',serif;">算力竞争格局</p>
+        <div style="width:32px; height:2px; background:#315d93; margin:0 0 10px;"></div>
+        <p style="margin:0 0 10px; font-size:13px; color:#0a1f3d; line-height:1.7; font-family:'Noto Serif SC','SimSun',serif;">2026 年，全球 AI 算力需求增长 5 倍，头部厂商纷纷布局自研芯片。</p>
+        <div style="border-left:3px solid #315d93; padding:8px 12px; background:#edf1f5; margin:0 0 10px;">
+          <p style="margin:0; font-size:12px; color:#5f6d78; line-height:1.5; font-family:'Noto Serif SC','SimSun',serif;">冷静、克制、用数据说话</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="card-tags">
+    <span>研究报告</span><span>数据分析</span><span>AI基础设施</span>
+  </div>
+</div>
+
+<!-- ========== 5. kraft-paper ========== -->
+<div class="card">
+  <div class="card-header">
+    <div class="name">牛皮纸 <code>kraft-paper</code></div>
+    <div class="colors">
+      <span style="background:#9b5a2e"></span>
+      <span style="background:#eedfc7"></span>
+      <span style="background:#2a1e13"></span>
+    </div>
+  </div>
+  <div class="preview">
+    <div class="preview-frame">
+      <div style="background:#eedfc7; padding:20px 16px;">
+        <div style="height:3px; background:#9b5a2e; width:100%; margin:0 0 12px;"></div>
+        <p style="margin:0 0 4px; font-size:11px; color:#9b5a2e; font-weight:600; letter-spacing:1px;">个人笔记</p>
+        <p style="margin:0 0 12px; font-size:18px; font-weight:700; color:#2a1e13; line-height:1.3; font-family:'Noto Serif SC','SimSun',serif;">一个独立开发者<br>的年度复盘</p>
+        <p style="margin:0 0 2px; font-size:36px; font-weight:700; color:rgba(155,90,46,0.12); line-height:1;">01</p>
+        <p style="margin:0 0 4px; font-size:15px; font-weight:700; color:#2a1e13; font-family:'Noto Serif SC','SimSun',serif;">从零到一</p>
+        <div style="width:32px; height:2px; background:#9b5a2e; margin:0 0 10px;"></div>
+        <p style="margin:0 0 10px; font-size:13px; color:#2a1e13; line-height:1.7; font-family:'Noto Serif SC','SimSun',serif;">辞职那天我在咖啡馆坐了一下午，想着接下来做什么。现在回头看，那是最正确的决定。</p>
+        <div style="border-left:3px solid #9b5a2e; padding:8px 12px; background:#f5ebd5; margin:0 0 10px;">
+          <p style="margin:0; font-size:12px; color:#755f49; line-height:1.5; font-family:'Noto Serif SC','SimSun',serif;">📝 像牛皮纸上写的手记</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="card-tags">
+    <span>个人随笔</span><span>踩坑记录</span><span>手作回忆</span>
+  </div>
+</div>
+
+<!-- ========== 6. swiss-blue ========== -->
+<div class="card">
+  <div class="card-header">
+    <div class="name">瑞士蓝 <code>swiss-blue</code></div>
+    <div class="colors">
+      <span style="background:#002FA7"></span>
+      <span style="background:#fafaf8"></span>
+      <span style="background:#0a0a0a"></span>
+    </div>
+  </div>
+  <div class="preview">
+    <div class="preview-frame">
+      <div style="background:#fafaf8; padding:20px 16px;">
+        <div style="height:4px; background:#002FA7; width:100%; margin:0 0 12px;"></div>
+        <p style="margin:0 0 12px; font-size:20px; font-weight:200; color:#0a0a0a; line-height:1.2; letter-spacing:-0.5px;">Claude Code<br>深度体验报告</p>
+        <p style="margin:0 0 2px; font-size:36px; font-weight:200; color:rgba(0,47,167,0.10); line-height:1;">01</p>
+        <p style="margin:0 0 4px; font-size:15px; font-weight:300; color:#0a0a0a;">核心能力</p>
+        <div style="width:32px; height:2px; background:#002FA7; margin:0 0 10px;"></div>
+        <p style="margin:0 0 10px; font-size:13px; color:#0a0a0a; line-height:1.7;">它不只是一个终端工具。从代码生成到项目架构，<span style="color:#002FA7; font-weight:bold;">Claude Code 重新定义了开发者工作流</span>。</p>
+        <div style="border-left:3px solid #002FA7; padding:8px 12px; background:#f7f8fa; margin:0 0 10px;">
+          <p style="margin:0; font-size:12px; color:#666; line-height:1.5;">大标题 200 字重，正文 400。越大越轻。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="card-tags">
+    <span>产品发布</span><span>工具推荐</span><span>硬核技术</span>
+  </div>
+</div>
+
+<!-- ========== 7. swiss-green ========== -->
+<div class="card">
+  <div class="card-header">
+    <div class="name">瑞士绿 <code>swiss-green</code></div>
+    <div class="colors">
+      <span style="background:#C5E803"></span>
+      <span style="background:#fafaf8"></span>
+      <span style="background:#0a0a0a"></span>
+    </div>
+  </div>
+  <div class="preview">
+    <div class="preview-frame">
+      <div style="background:#fafaf8; padding:20px 16px;">
+        <div style="height:4px; background:#C5E803; width:100%; margin:0 0 12px;"></div>
+        <p style="margin:0 0 12px; font-size:20px; font-weight:200; color:#0a0a0a; line-height:1.2; letter-spacing:-0.5px;">本周 AI 工具<br>快讯速递</p>
+        <p style="margin:0 0 2px; font-size:36px; font-weight:200; color:rgba(197,232,3,0.20); line-height:1;">01</p>
+        <p style="margin:0 0 4px; font-size:15px; font-weight:300; color:#0a0a0a;">Cursor 1.0 正式发布</p>
+        <div style="width:32px; height:2px; background:#C5E803; margin:0 0 10px;"></div>
+        <p style="margin:0 0 10px; font-size:13px; color:#0a0a0a; line-height:1.7;">AI 代码编辑器 Cursor 正式发布 1.0 版本，<span style="color:#4a5a00; font-weight:bold;">支持多文件编辑和自动测试生成</span>。</p>
+        <div style="background:#C5E803; padding:8px 12px; margin:0 0 10px;">
+          <p style="margin:0; font-size:12px; color:#0a0a0a; font-weight:600;">🟢 绿底用黑字，不用白字！</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="card-tags">
+    <span>新工具体验</span><span>AI快讯</span><span>动态更新</span>
+  </div>
+</div>
+
+<!-- ========== 8. noir-gothic ========== -->
+<div class="card">
+  <div class="card-header">
+    <div class="name">暗黑哥特 <code>noir-gothic</code></div>
+    <div class="colors">
+      <span style="background:#c9a96e"></span>
+      <span style="background:#0d0d0d"></span>
+      <span style="background:#c0c0c0"></span>
+    </div>
+  </div>
+  <div class="preview">
+    <div class="preview-frame">
+      <div style="background:#0d0d0d; padding:20px 16px;">
+        <p style="margin:0 0 4px; font-size:11px; color:#c9a96e; font-weight:600; letter-spacing:2px; font-family:Georgia,serif;">MUSIC</p>
+        <p style="margin:0 0 12px; font-size:18px; font-weight:700; color:#fff; line-height:1.3; font-family:Georgia,serif;">当旋律坠入<br>永恒的暗夜</p>
+        <p style="margin:0 0 2px; font-size:36px; font-weight:100; color:rgba(201,169,110,0.08); line-height:1; font-family:Georgia,serif;">01</p>
+        <p style="margin:0 0 4px; font-size:15px; font-weight:700; color:#fff; font-family:Georgia,serif;">序曲 · 黄昏降临</p>
+        <div style="width:32px; height:2px; background:#c9a96e; margin:0 0 10px;"></div>
+        <p style="margin:0 0 10px; font-size:13px; color:#c0c0c0; line-height:1.8; font-family:Georgia,serif;">低音提琴在寂静中苏醒，每一个音符都像是从远古传来的叹息。</p>
+        <div style="border-left:2px solid #8b1a1a; padding:8px 12px; background:#161616; margin:0 0 10px;">
+          <p style="margin:0; font-size:12px; color:#c9a96e; line-height:1.5; font-family:Georgia,serif;">「 音乐是时间的回声 」</p>
+        </div>
+        <p style="margin:0; text-align:center; color:rgba(201,169,110,0.3);">— ◆ —</p>
+      </div>
+    </div>
+  </div>
+  <div class="card-tags">
+    <span>音乐评论</span><span>影评</span><span>创意写作</span><span>艺术</span>
+  </div>
+</div>
+
+<!-- ========== 9. ink-wash ========== -->
+<div class="card">
+  <div class="card-header">
+    <div class="name">水墨中国 <code>ink-wash</code></div>
+    <div class="colors">
+      <span style="background:#c23a2b"></span>
+      <span style="background:#f5f0e8"></span>
+      <span style="background:#1a1a1a"></span>
+    </div>
+  </div>
+  <div class="preview">
+    <div class="preview-frame">
+      <div style="background:#f5f0e8; padding:20px 16px;">
+        <div style="display:inline-block; border:2px solid #c23a2b; padding:2px 8px; margin:0 0 8px;">
+          <p style="margin:0; font-size:11px; color:#c23a2b; font-weight:600; font-family:'SimSun',serif;">国学经典</p>
+        </div>
+        <p style="margin:0 0 12px; font-size:18px; font-weight:700; color:#1a1a1a; line-height:1.3; font-family:'SimSun',serif;">中医养生<br>四季调理之道</p>
+        <p style="margin:0 0 2px; font-size:32px; font-weight:700; color:rgba(194,58,43,0.10); line-height:1; font-family:'SimSun',serif;">壹</p>
+        <p style="margin:0 0 4px; font-size:15px; font-weight:700; color:#1a1a1a; font-family:'SimSun',serif;">春生 · 养肝护阳</p>
+        <div style="width:32px; height:2px; background:#c23a2b; margin:0 0 10px;"></div>
+        <p style="margin:0 0 10px; font-size:13px; color:#1a1a1a; line-height:1.8; font-family:'SimSun',serif;">春三月，此谓发陈。天地俱生，万物以荣。夜卧早起，广步于庭。</p>
+        <div style="border-left:3px solid #1a1a1a; padding:8px 12px; background:#faf6ef; margin:0 0 10px;">
+          <p style="margin:0; font-size:12px; color:#1a1a1a; font-family:'SimSun',serif;">— 《黄帝内经·素问》</p>
+        </div>
+        <p style="margin:0; text-align:center; font-size:13px; color:#c23a2b; font-family:'SimSun',serif;">— 完 —</p>
+      </div>
+    </div>
+  </div>
+  <div class="card-tags">
+    <span>中国文化</span><span>国学</span><span>中医</span><span>节日</span>
+  </div>
+</div>
+
+<!-- ========== 10. fantasy-dream ========== -->
+<div class="card">
+  <div class="card-header">
+    <div class="name">梦幻童话 <code>fantasy-dream</code></div>
+    <div class="colors">
+      <span style="background:#9b72cf"></span>
+      <span style="background:#f8f3fc"></span>
+      <span style="background:#2d1b4e"></span>
+    </div>
+  </div>
+  <div class="preview">
+    <div class="preview-frame">
+      <div style="background:#f8f3fc; padding:20px 16px;">
+        <p style="margin:0 0 4px; font-size:11px; color:#9b72cf; font-weight:600; letter-spacing:1px;">✦ 灵感故事</p>
+        <p style="margin:0 0 12px; font-size:18px; font-weight:600; color:#2d1b4e; line-height:1.3;">那些藏在深夜里<br>的小小梦想 <span style="color:#d4a843;">✦</span></p>
+        <p style="margin:0 0 2px; font-size:36px; font-weight:200; color:rgba(155,114,207,0.10); line-height:1;">01</p>
+        <p style="margin:0 0 4px; font-size:15px; font-weight:600; color:#2d1b4e;">星空下的约定</p>
+        <div style="width:32px; height:3px; background:#e8a0bf; margin:0 0 10px; border-radius:2px;"></div>
+        <p style="margin:0 0 10px; font-size:13px; color:#2d1b4e; line-height:1.7;">每个人心中都有一片秘密花园，那里种满了未曾说出口的心愿和憧憬。</p>
+        <div style="border-left:3px solid #e8a0bf; padding:8px 12px; background:#fcf8ff; border-radius:8px; margin:0 0 10px;">
+          <p style="margin:0; font-size:12px; color:#9b72cf; line-height:1.5;">🌙 愿你的每个梦都被温柔以待</p>
+        </div>
+        <p style="margin:0; text-align:center; color:rgba(155,114,207,0.3);">— ✦ —</p>
+      </div>
+    </div>
+  </div>
+  <div class="card-tags">
+    <span>创意灵感</span><span>梦想故事</span><span>音乐分享</span><span>生活方式</span>
+  </div>
+</div>
+
+<!-- ========== 11. cyberpunk-neon ========== -->
+<div class="card">
+  <div class="card-header">
+    <div class="name">赛博霓虹 <code>cyberpunk-neon</code></div>
+    <div class="colors">
+      <span style="background:#00f0ff"></span>
+      <span style="background:#0a0e1a"></span>
+      <span style="background:#e0e8f0"></span>
+    </div>
+  </div>
+  <div class="preview">
+    <div class="preview-frame">
+      <div style="background:#0a0e1a; padding:20px 16px;">
+        <p style="margin:0 0 4px; font-size:11px; color:#ff2d6a; font-weight:600; letter-spacing:2px;">AI FRONTIER</p>
+        <p style="margin:0 0 12px; font-size:18px; font-weight:700; color:#e0e8f0; line-height:1.3; font-family:'Consolas','Courier New',monospace; text-shadow:0 0 8px rgba(0,240,255,0.3);">当 AI 学会<br><span style="color:#00f0ff; text-shadow:0 0 8px rgba(0,240,255,0.4);">自我进化</span></p>
+        <p style="margin:0 0 2px; font-size:36px; font-weight:700; color:rgba(0,240,255,0.08); line-height:1; font-family:'Consolas',monospace;">01</p>
+        <p style="margin:0 0 4px; font-size:15px; font-weight:700; color:#e0e8f0; text-shadow:0 0 6px rgba(0,240,255,0.3);">涌现的智能</p>
+        <div style="width:32px; height:2px; background:#00f0ff; margin:0 0 10px; box-shadow:0 0 6px rgba(0,240,255,0.4);"></div>
+        <p style="margin:0 0 10px; font-size:13px; color:#e0e8f0; line-height:1.8;">我们正站在一个奇异的时间节点——<span style="color:#00f0ff; text-shadow:0 0 6px rgba(0,240,255,0.3);">机器不再只是工具</span>。</p>
+        <div style="border-left:2px solid #ff2d6a; padding:8px 12px; background:#111827; margin:0 0 10px;">
+          <p style="margin:0; font-size:12px; color:#e0e8f0; line-height:1.5; font-family:'Consolas',monospace;">> system: consciousness.init()</p>
+        </div>
+        <p style="margin:0; text-align:center; font-size:12px; color:rgba(0,240,255,0.4); font-family:'Consolas',monospace;">// EOF //</p>
+      </div>
+    </div>
+  </div>
+  <div class="card-tags">
+    <span>AI前沿</span><span>Web3</span><span>黑客文化</span><span>极客</span>
+  </div>
+</div>
+
+<!-- ========== 12. retro-press ========== -->
+<div class="card">
+  <div class="card-header">
+    <div class="name">复古报纸 <code>retro-press</code></div>
+    <div class="colors">
+      <span style="background:#8b2500"></span>
+      <span style="background:#f4eed7"></span>
+      <span style="background:#1a1a1a"></span>
+    </div>
+  </div>
+  <div class="preview">
+    <div class="preview-frame">
+      <div style="background:#f4eed7; padding:16px; border:3px solid #1a1a1a;">
+        <p style="margin:0 0 2px; font-size:10px; color:#1a1a1a; font-family:Georgia,serif; letter-spacing:1px;">Vol.2026 · 第24期 · 2026年6月7日</p>
+        <div style="height:2px; background:#1a1a1a; margin:4px 0;"></div>
+        <p style="margin:6px 0; font-size:20px; font-weight:900; color:#1a1a1a; line-height:1.2; font-family:Georgia,serif;">AI 行业<br>本周要闻</p>
+        <div style="height:1px; background:#1a1a1a; margin:4px 0;"></div>
+        <div style="height:1px; background:#1a1a1a; margin:2px 0 8px;"></div>
+        <p style="margin:0 0 4px; font-size:14px; font-weight:700; color:#1a1a1a; font-family:Georgia,serif;">OpenAI 发布 GPT-5</p>
+        <div style="height:1px; background:#1a1a1a; margin:0 0 6px;"></div>
+        <p style="margin:0 0 8px; font-size:12px; color:#1a1a1a; line-height:1.7; font-family:Georgia,serif;">本周最重磅的消息，OpenAI 正式推出 GPT-5 模型，推理能力提升 3 倍。</p>
+        <p style="margin:0 0 4px; font-size:13px; font-weight:700; color:#8b2500; font-family:Georgia,serif;">02 · Anthropic 获新一轮融资</p>
+        <div style="height:1px; background:#1a1a1a; margin:0 0 6px;"></div>
+        <p style="margin:0 0 8px; font-size:12px; color:#1a1a1a; line-height:1.7; font-family:Georgia,serif;">估值突破千亿美元，Agent 赛道持续火热。</p>
+      </div>
+    </div>
+  </div>
+  <div class="card-tags">
+    <span>新闻周报</span><span>月度盘点</span><span>行业速递</span>
+  </div>
+</div>
+
+</div>
+
+<div class="footer">
+  <p>wechat-typesetting-cy · <a href="https://github.com/jun7799/wechat-typesetting-cy">GitHub</a> · 公众号：AI混子-俊</p>
+</div>
+
+</body>
+</html>
